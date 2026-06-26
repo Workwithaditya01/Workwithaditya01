@@ -1,6 +1,6 @@
 # Hi 👋 I'm Aditya Sondekar
 
-Aspiring AI Engineer | DevOps Learner
+Aspiring DevOps Engineer | DevOps Learner
 
 ## 🚀 Currently Working On
 
