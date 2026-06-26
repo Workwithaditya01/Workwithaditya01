@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi 👋 I'm Aditya Sondekar
 
-<!--
-**Workwithaditya01/Workwithaditya01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring AI Engineer | DevOps Learner
 
-Here are some ideas to get you started:
+## 🚀 Currently Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 90 Days of DevOps Challenge
+- Linux
+- Git & GitHub
+- Shell Scripting
+- Python
+- AWS
+
+## 🛠 Skills
+
+- Linux
+- Git
+- GitHub
+- Bash
+- Python
+- Docker (Learning)
+- AWS (Learning)
+
+## 📂 Featured Projects
+
+- 90 Days of DevOps
+- DevOps Notes
+- Shell Scripts
+- Python Scripts
+
+## 🌱 Currently Learning
+
+- Docker
+- Kubernetes
+- Terraform
+- Jenkins
+
+## 📫 Reach Me
+
+- LinkedIn: https://www.linkedin.com/in/aditya-sondekar-482a83282/
+- Email: workswithaditya01@gmail.com
