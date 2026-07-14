@@ -2,7 +2,7 @@
 
 <!-- Animated typing header -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Aditya+%F0%9F%91%8B;Aspiring+DevOps+Engineer+%F0%9F%A4%96;DevOps+%2B+Cloud+Enthusiast+%E2%98%81%EF%B8%8F; Building.+Breaking.+Learning.+Repeat." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=00C9FF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Aditya+%F0%9F%91%8B;Aspiring+DevOps+Engineer+%F0%9F%A4%96;DevOps+%2B+Cloud+Enthusiast+%E2%98%81%EF%B8%8F;Building.+Breaking.+Learning.+Repeat." alt="Typing SVG" />
 </a>
 
 <br/>
