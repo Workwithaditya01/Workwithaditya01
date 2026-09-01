@@ -24,7 +24,7 @@
 - 🧠 Continuously sharpening my **DSA** and **System Design** skills
 - 🌱 I believe in learning by **building, documenting, and sharing** publicly
 - 🤝 Open to collaborating on open-source projects and innovative ideas
-- 🎯 **Goal:** Become an advanced AI Engineer while staying strong in DevOps & Cloud
+- 🎯 **Goal:** Become an advanced DevOps Engineer 
 
 ---
 
